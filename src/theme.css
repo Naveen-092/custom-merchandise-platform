@@ -493,3 +493,13 @@ button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
   .canvas-stage { min-height: 430px; }
   .editor-tabs button { min-height: 50px; }
 }
+
+/* Give the all-products page a more compact editorial header and calmer product scale. */
+.page-wrap:has(.shop-filters) .page-intro{max-width:1150px;margin:0 auto 24px;padding:30px 22px 25px}
+.page-wrap:has(.shop-filters) .page-intro h1{margin:11px 0 10px;font-size:clamp(42px,4.4vw,60px);line-height:1.03}
+.page-wrap:has(.shop-filters) .page-intro p{font-size:14px;line-height:1.55}
+.shop-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.shop-grid .product-image-wrap{height:300px}
+@media(min-width:1400px){.shop-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}.shop-grid .product-image-wrap{height:290px}}
+@media(max-width:1050px) and (min-width:761px){.shop-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.shop-grid .product-image-wrap{height:260px}.page-wrap:has(.shop-filters) .page-intro{padding:27px 20px 23px}}
+@media(max-width:760px){.page-wrap:has(.shop-filters) .page-intro{margin:0 0 18px;padding:24px 14px 21px}.page-wrap:has(.shop-filters) .page-intro h1{font-size:clamp(37px,10vw,45px)}.page-wrap:has(.shop-filters) .page-intro p{font-size:13px}.shop-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.shop-grid .product-image-wrap{height:220px}}
