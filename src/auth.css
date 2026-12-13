@@ -136,6 +136,9 @@
 button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #85927b;outline-offset:3px}
 @media(max-width:620px){.admin-profile-card{display:grid;grid-template-columns:auto 1fr;gap:12px;padding:16px}.admin-profile-card .admin-role-pill{grid-column:1;grid-row:2;justify-self:start}.admin-profile-card .button{grid-column:2;grid-row:2;justify-self:end}.admin-profile-copy h2{font-size:18px}}
 @media(prefers-reduced-motion:reduce){.page-wrap,.admin-page,.auth-page,.entry-page,.admin-profile-card{animation:none!important}.desktop-nav a,.footer a,.icon-button,.save-button,.filter-pills button,.size-options button,.swatch,.account-panel,.admin-panel,.admin-stat-grid article,.button,.account-panel-head>a,.account-panel-head>button{transition:none!important}}
+.auth-demo-help{margin:17px 0 0;text-align:center;color:#7e8378;font-size:11px}
+.auth-demo-help button{padding:0;border:0;border-bottom:1px solid #9aa18e;background:none;color:#53644f;font:600 11px 'DM Sans',sans-serif;cursor:pointer}
+.auth-demo-help button:hover{color:#2f4334;border-color:#2f4334}
 .hero-visual{isolation:isolate}
 .hero-slide-image{animation:hero-slide-enter .72s cubic-bezier(.2,.75,.25,1) both;will-change:transform,opacity}
 @keyframes hero-slide-enter{from{opacity:.35;transform:translateX(28px) scale(1.025)}to{opacity:1;transform:translateX(0) scale(1)}}
