@@ -135,6 +135,36 @@
 .swatch:hover,.save-button:hover{transform:scale(1.07)}
 button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #85927b;outline-offset:3px}
 @media(max-width:620px){.admin-profile-card{display:grid;grid-template-columns:auto 1fr;gap:12px;padding:16px}.admin-profile-card .admin-role-pill{grid-column:1;grid-row:2;justify-self:start}.admin-profile-card .button{grid-column:2;grid-row:2;justify-self:end}.admin-profile-copy h2{font-size:18px}}
+.admin-catalog-manager{margin-top:18px}
+.admin-catalog-manager>.admin-panel-head{align-items:center;gap:18px}
+.admin-catalog-manager>.admin-panel-head>div p{max-width:520px;margin:8px 0 0;color:#7e8378;font-size:12px;line-height:1.6}
+.admin-catalog-manager>.admin-panel-head>.button{flex:none;min-height:43px}
+.admin-managed-products{display:grid;gap:8px;max-height:620px;overflow:auto;padding:2px 4px 2px 0}
+.admin-managed-product{display:grid;grid-template-columns:68px minmax(0,1fr) auto;align-items:center;gap:15px;min-width:0;padding:10px;border:1px solid #e8e9e2;border-radius:5px;background:#fffefa;transition:border-color .2s,background .2s}
+.admin-managed-product:hover{border-color:#d5dccf;background:#fbfcf8}
+.admin-managed-product>img{display:block;width:68px;height:72px;object-fit:cover;border-radius:3px;background:#efeee8}
+.admin-managed-copy{display:grid;gap:4px;min-width:0}
+.admin-managed-copy>b{overflow:hidden;color:#363d34;font-size:13px;text-overflow:ellipsis;white-space:nowrap}
+.admin-managed-copy>span{color:#66705e;font-size:11px;font-weight:600}
+.admin-managed-copy>small{overflow:hidden;color:#888c83;font-size:10px;text-overflow:ellipsis;white-space:nowrap}
+.admin-managed-actions{display:flex;gap:7px}
+.admin-managed-actions button{min-height:34px;padding:0 11px;border:1px solid #dfe2d9;border-radius:3px;background:#fff;color:#4e5f4b;font-size:11px;cursor:pointer;transition:background .2s,border-color .2s}
+.admin-managed-actions button:hover{background:#f0f3ed;border-color:#bfcab8}
+.admin-managed-actions button.remove{color:#976659}
+.admin-managed-actions button.remove:hover{background:#fbf1ed;border-color:#e6c9be}
+.admin-product-editor{margin:0 0 16px;padding:clamp(16px,3vw,24px);border:1px solid #dfe4d8;border-radius:6px;background:#f5f7f1;animation:entry-rise .25s ease both}
+.admin-editor-heading{display:flex;justify-content:space-between;align-items:center;margin-bottom:17px}
+.admin-editor-heading h3{margin:5px 0 0;color:#30372f;font:500 22px 'Playfair Display',serif}
+.admin-editor-close{width:34px;height:34px;border:1px solid #d9ded3;border-radius:50%;background:#fff;color:#63715c;font-size:22px;line-height:1;cursor:pointer}
+.admin-editor-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.admin-editor-grid label{display:flex;flex-direction:column;gap:6px;min-width:0;color:#656d61;font-size:11px;font-weight:600}
+.admin-editor-grid input,.admin-editor-grid textarea{width:100%;min-width:0;min-height:42px;padding:10px 11px;border:1px solid #dce0d7;border-radius:3px;background:#fff;color:#343a32;font:13px 'DM Sans',sans-serif}
+.admin-editor-grid input[type=color]{height:42px;padding:5px}
+.admin-editor-grid textarea{resize:vertical;line-height:1.5}
+.admin-editor-grid .admin-editor-wide{grid-column:1/-1}
+.admin-editor-actions{display:flex;justify-content:flex-end;gap:9px;margin-top:16px}
+.admin-editor-actions .button{min-height:40px}
+@media(max-width:620px){.admin-catalog-manager>.admin-panel-head{align-items:flex-start;flex-direction:column}.admin-managed-product{grid-template-columns:54px minmax(0,1fr);gap:10px;padding:8px}.admin-managed-product>img{width:54px;height:60px}.admin-managed-copy>b{font-size:12px}.admin-managed-copy>small{display:none}.admin-managed-actions{grid-column:2;justify-content:flex-end}.admin-managed-actions button{min-height:32px}.admin-editor-grid{grid-template-columns:1fr}.admin-editor-grid .admin-editor-wide{grid-column:auto}.admin-editor-actions{flex-wrap:wrap}.admin-editor-actions .button{flex:1}}
 @media(prefers-reduced-motion:reduce){.page-wrap,.admin-page,.auth-page,.entry-page,.admin-profile-card{animation:none!important}.desktop-nav a,.footer a,.icon-button,.save-button,.filter-pills button,.size-options button,.swatch,.account-panel,.admin-panel,.admin-stat-grid article,.button,.account-panel-head>a,.account-panel-head>button{transition:none!important}}
 .auth-demo-help{margin:17px 0 0;text-align:center;color:#7e8378;font-size:11px}
 .auth-demo-help button{padding:0;border:0;border-bottom:1px solid #9aa18e;background:none;color:#53644f;font:600 11px 'DM Sans',sans-serif;cursor:pointer}

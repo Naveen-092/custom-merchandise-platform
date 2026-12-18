@@ -23,4 +23,4 @@ export const products = [
 
 export const categories = [...new Map(products.map(product => [product.category, { name: product.category, count: 'BROWSE THE EDIT', image: product.image }])).values()]
 
-export const imageUrl = (id, width = 800) => `https://images.unsplash.com/${id}?auto=format&fit=crop&w=${width}&q=85`
+export const imageUrl = (id, width = 800) => !id ? '' : /^(https?:)?\/\//.test(id) || id.startsWith('/') ? id : `https://images.unsplash.com/${id}?auto=format&fit=crop&w=${width}&q=85`
